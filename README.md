@@ -65,7 +65,7 @@ These constants are at the top of the script; the namespace `onlineshop` is hard
    ```
    For each scaling step it prints the deployment name, the average utilization and the replica count before and after.
 
-To compare with the built-in HPA, `src/ExampleHPA.yaml` is a `autoscaling/v2` HorizontalPodAutoscaler for `frontend` with a CPU target of 70% (1–3 replicas).
+To compare with the built-in HPA, `src/ExampleHPA.yaml` is an `autoscaling/v2` HorizontalPodAutoscaler for `frontend` with a CPU target of 70% (1–3 replicas).
 
 ## Demo-MicroService Folder
 
